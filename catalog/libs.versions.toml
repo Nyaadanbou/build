@@ -167,7 +167,7 @@ configurate-gson = { group = "cc.mewcraft.configurate", name = "configurate-gson
 configurate-extra-kotlin = { group = "cc.mewcraft.configurate", name = "configurate-extra-kotlin", version.ref = "configurate" }
 configurate-extra-dfu4 = { group = "cc.mewcraft.configurate", name = "configurate-extra-dfu4", version.ref = "configurate" }
 configurate-extra-dfu8 = { group = "cc.mewcraft.configurate", name = "configurate-extra-dfu8", version.ref = "configurate" }
-simplixstorage = { group = "com.github.simplix-softworks", name = "simplixstorage", version = "3.2.6" }
+simplixstorage = { group = "com.github.simplix-softworks", name = "simplixstorage", version = "3.2.7" }
 
 # I18n
 lang-bukkit = { group = "de.themoep.utils", name = "lang-bukkit", version.ref = "i18n" }
